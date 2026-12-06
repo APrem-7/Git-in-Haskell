@@ -1,0 +1,14 @@
+# Haskell build artifacts
+dist/
+dist-newstyle/
+.stack-work/
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+.ghc.environment.*
+cabal.sandbox.config
+cabal.project.local
+
+# macOS
+.DS_Store
